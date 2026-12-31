@@ -1,0 +1,9 @@
+body {background-color: #f4f7fb;}
+h1, h2, h3 {color:#0b2a6b;}
+p{line-height: 1.6;}
+a {color:#c2185b;}
+nav a {text-decoration: none;}
+.card {background-color :white; padding: 16px;}
+#main-title {text-transform: uppercase;}
+header p {color: red;}
+h2 {font-style: italic;}
