@@ -38,3 +38,6 @@ nav a {
 }
 * {box-sizing: border-box; }
 section { padding: 24px; margin: 16px 0; }
+.navbar { position: sticky; top: 0; z-index: 100; background-color: #0b2a6b; padding:12px;}
+.navbar a { color: white;}
+.back-to-top {position: fixed; bottom: 20px; right: 20px; background-color: gold; padding: 10px; }
